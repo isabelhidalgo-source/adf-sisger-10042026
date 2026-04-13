@@ -1,0 +1,9 @@
+{
+	"name": "df-ucb-sisger-67420120123",
+	"location": "mexicocentral",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "ddd93fe8-ffea-4a59-a6b5-a0528210fa40",
+		"tenantId": "cc28633f-12b8-46cb-bc15-951dae239b4d"
+	}
+}
